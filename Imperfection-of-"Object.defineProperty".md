@@ -1,12 +1,10 @@
 Your can't set value to an unobserved property directly using "=" operator. Look at the case:
 ```js
 var mux = new Mux({
-    deep: true
-    props: function () {
-        return {
-            wiki: {
-                title: 'muxjs'
-            }
+    deep: true,
+    props: {
+        wiki: {
+            title: 'muxjs'
         }
     }
 })
