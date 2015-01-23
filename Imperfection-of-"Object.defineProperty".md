@@ -1,5 +1,4 @@
-## Imperfection of "Object.defineProperty"
-
+Your can't set value to an unobserved property directly using "=" operator. Look at the case:
 ```js
 var mux = new Mux({
     deep: true
