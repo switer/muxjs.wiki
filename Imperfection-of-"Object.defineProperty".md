@@ -13,7 +13,7 @@ mux.$watch('wiki.title', function (next, pre) {
     next // --> "mux.js"
     pre // --> "muxjs"
 })
-mux.wiki.title = "mux.js"
+mux.$set('wiki.title', 'mux.js')
 ```
 
 Then append a new property to **wiki** object:
