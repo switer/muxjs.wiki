@@ -1,1 +1,1 @@
-[ :bookmark:  API Reference Navigation](#api-reference)
+[ :bookmark:  API Reference](https://github.com/switer/muxjs#api-reference)
