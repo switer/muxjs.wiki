@@ -1,4 +1,6 @@
-Your can't set value to an unobserved property directly using "=" operator. Look at the case:
+Your can't set value to an unobserved property directly using "=" operator. Because it can't observe a not exist
+property of an object using **Object.defineProperty**.
+Look at the case:
 ```js
 var mux = new Mux({
     deep: true,
@@ -25,7 +27,7 @@ mux.$watch('wiki.content', function (next, pre) {
 mux.wiki.content = 'doc of mux.js'
 ```
 
-Resolve with *$set()*: 
+Resolve with **$set()**: 
 ```js
 mux.$watch('wiki.content', function (next, pre) {
     next // --> "mux.js"
