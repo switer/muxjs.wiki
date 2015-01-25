@@ -31,7 +31,7 @@ for (prop in options) {
 Object.defineProperty(model, defOpts)
 ```
 
-Currently (version: 2.0.4), [Muxjs](https://github.com/switer/muxjs) is using *defineProperties* for observing multiple property at once.
+Currently (version: 2.0.4), [Muxjs](https://github.com/switer/muxjs) use *defineProperties* for observing multiple property at once.
 
 
-But `looped-defineProperty` is faster than `defineproperties` after compare, so using **looped-defineProperty** instead of **defineproperties**
+But `looped-defineProperty` is faster than `defineproperties` after compare, so use **looped-defineProperty** instead of **defineproperties**
