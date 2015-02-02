@@ -12,7 +12,7 @@ But defineProperty that property name is a number or number string, it is much s
 ```js
 var obj = {}
 console.time('def number')
-Object.defineProperty(arr, 0, {
+Object.defineProperty(obj, 0, {
 get: function () {},
 set: function () {}
 })
